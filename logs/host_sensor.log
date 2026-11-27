@@ -1,0 +1,86 @@
+2026-04-05 23:53:48,753 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:54:00,322 [host_sensor] INFO: Host sensor stopped — 40 events processed
+2026-04-05 23:54:28,129 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:54:39,806 [host_sensor] INFO: Host sensor stopped — 40 events processed
+2026-04-05 23:54:40,128 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:54:50,737 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-05 23:54:51,044 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:55:05,740 [host_sensor] INFO: Host sensor stopped — 75 events processed
+2026-04-05 23:55:05,781 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:55:19,720 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-05 23:55:19,979 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:55:25,684 [host_sensor] WARNING: Host sensor DISABLED (simulated failure)
+2026-04-05 23:55:29,457 [host_sensor] INFO: Host sensor re-enabled
+2026-04-05 23:55:33,036 [host_sensor] INFO: Host sensor stopped — 40 events processed
+2026-04-05 23:56:56,067 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:57:07,640 [host_sensor] INFO: Host sensor stopped — 40 events processed
+2026-04-05 23:57:07,744 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:57:18,209 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-05 23:57:18,518 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:57:33,260 [host_sensor] INFO: Host sensor stopped — 75 events processed
+2026-04-05 23:57:33,581 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:57:47,539 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-05 23:57:47,737 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-05 23:57:53,386 [host_sensor] WARNING: Host sensor DISABLED (simulated failure)
+2026-04-05 23:57:57,212 [host_sensor] INFO: Host sensor re-enabled (skipped events written while disabled)
+2026-04-05 23:58:00,925 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-06 00:03:07,087 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-06 00:03:18,600 [host_sensor] INFO: Host sensor stopped — 40 events processed
+2026-04-06 00:03:18,718 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-06 00:03:29,371 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-06 00:03:29,492 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-06 00:03:44,338 [host_sensor] INFO: Host sensor stopped — 75 events processed
+2026-04-06 00:03:44,363 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-06 00:03:58,259 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-06 00:03:58,458 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-06 00:04:04,193 [host_sensor] WARNING: Host sensor DISABLED (simulated failure)
+2026-04-06 00:04:08,028 [host_sensor] INFO: Host sensor re-enabled (skipped events written while disabled)
+2026-04-06 00:04:11,681 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-06 00:07:04,828 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-06 00:07:16,667 [host_sensor] INFO: Host sensor stopped — 40 events processed
+2026-04-06 00:07:16,785 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-06 00:07:27,258 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-06 00:07:27,454 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-06 00:07:42,163 [host_sensor] INFO: Host sensor stopped — 75 events processed
+2026-04-06 00:07:42,281 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-06 00:07:56,123 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-06 00:07:56,396 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-06 00:08:02,116 [host_sensor] WARNING: Host sensor DISABLED (simulated failure)
+2026-04-06 00:08:05,913 [host_sensor] INFO: Host sensor re-enabled (skipped events written while disabled)
+2026-04-06 00:08:09,251 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-07 19:06:39,320 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 19:06:50,878 [host_sensor] INFO: Host sensor stopped — 40 events processed
+2026-04-07 19:06:51,279 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 19:07:01,775 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-07 19:07:01,941 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 19:07:16,485 [host_sensor] INFO: Host sensor stopped — 75 events processed
+2026-04-07 19:07:16,807 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 19:07:30,711 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-07 19:07:30,894 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 19:07:36,555 [host_sensor] WARNING: Host sensor DISABLED (simulated failure)
+2026-04-07 19:07:40,302 [host_sensor] INFO: Host sensor re-enabled (skipped events written while disabled)
+2026-04-07 19:07:44,009 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-07 22:53:56,411 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 22:54:07,867 [host_sensor] INFO: Host sensor stopped — 40 events processed
+2026-04-07 22:54:07,970 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 22:54:18,323 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-07 22:54:18,569 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 22:54:32,938 [host_sensor] INFO: Host sensor stopped — 75 events processed
+2026-04-07 22:54:33,074 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 22:54:46,887 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-07 22:54:47,117 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 22:54:52,783 [host_sensor] WARNING: Host sensor DISABLED (simulated failure)
+2026-04-07 22:54:56,520 [host_sensor] INFO: Host sensor re-enabled (skipped events written while disabled)
+2026-04-07 22:55:00,223 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-07 23:10:10,861 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 23:10:22,829 [host_sensor] INFO: Host sensor stopped — 50 events processed
+2026-04-07 23:10:23,074 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 23:10:34,429 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-07 23:10:34,695 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 23:10:48,720 [host_sensor] INFO: Host sensor stopped — 90 events processed
+2026-04-07 23:10:48,793 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 23:11:01,278 [host_sensor] INFO: Host sensor stopped — 20 events processed
+2026-04-07 23:11:01,474 [host_sensor] INFO: Host sensor started — monitoring logs/host.log
+2026-04-07 23:11:07,136 [host_sensor] WARNING: Host sensor DISABLED (simulated failure)
+2026-04-07 23:11:11,501 [host_sensor] INFO: Host sensor re-enabled (skipped events written while disabled)
+2026-04-07 23:11:15,232 [host_sensor] INFO: Host sensor stopped — 20 events processed

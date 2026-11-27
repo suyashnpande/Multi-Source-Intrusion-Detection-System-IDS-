@@ -1,0 +1,1 @@
+{"alert_id": "ssh_brute_force_127.0.0.1_1775583668", "timestamp": "2026-04-07T17:41:08.028044+00:00", "emit_time": "2026-04-07T17:41:08.028044+00:00", "rule": "ssh_brute_force", "severity": "High", "score": 7, "sources": ["network"], "ip": "127.0.0.1", "detail": "SSH brute force: 5 connections to port 8022 in 30s"}

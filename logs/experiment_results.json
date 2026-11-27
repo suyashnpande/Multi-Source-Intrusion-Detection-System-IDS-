@@ -1,0 +1,121 @@
+[
+  {
+    "scenario": "brute_force",
+    "expected_rules": [
+      "cross_source_correlation",
+      "login_brute_force",
+      "ssh_brute_force"
+    ],
+    "fired_rules": [
+      "login_brute_force",
+      "ssh_brute_force"
+    ],
+    "total_alerts": 2,
+    "tp": 2,
+    "fp": 0,
+    "fn": 1,
+    "tn": 20,
+    "precision": 1.0,
+    "recall": 0.6667,
+    "f1_score": 0.8,
+    "fpr": 0.0,
+    "fnr": 0.3333,
+    "alert_latency_ms": 376.5,
+    "cpu_usage_percent": 20.2,
+    "memory_usage_mb": 21.3
+  },
+  {
+    "scenario": "port_scan",
+    "expected_rules": [
+      "fast_port_scan",
+      "slow_port_scan"
+    ],
+    "fired_rules": [
+      "fast_port_scan",
+      "slow_port_scan"
+    ],
+    "total_alerts": 2,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 20,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "alert_latency_ms": 156.6,
+    "cpu_usage_percent": 2.0,
+    "memory_usage_mb": 21.3
+  },
+  {
+    "scenario": "noise_injection",
+    "expected_rules": [
+      "cross_source_correlation",
+      "login_brute_force",
+      "ssh_brute_force"
+    ],
+    "fired_rules": [
+      "login_brute_force",
+      "ssh_brute_force"
+    ],
+    "total_alerts": 2,
+    "tp": 2,
+    "fp": 0,
+    "fn": 1,
+    "tn": 20,
+    "precision": 1.0,
+    "recall": 0.6667,
+    "f1_score": 0.8,
+    "fpr": 0.0,
+    "fnr": 0.3333,
+    "alert_latency_ms": 1927.8,
+    "cpu_usage_percent": 2.2,
+    "memory_usage_mb": 21.6
+  },
+  {
+    "scenario": "replay_attack",
+    "expected_rules": [
+      "replay_attack"
+    ],
+    "fired_rules": [
+      "replay_attack"
+    ],
+    "total_alerts": 1,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 20,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "alert_latency_ms": 2016.6,
+    "cpu_usage_percent": 3.0,
+    "memory_usage_mb": 21.6
+  },
+  {
+    "scenario": "sensor_failure",
+    "expected_rules": [
+      "ssh_brute_force"
+    ],
+    "fired_rules": [
+      "ssh_brute_force"
+    ],
+    "total_alerts": 1,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 20,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "alert_latency_ms": 891.5,
+    "cpu_usage_percent": 5.6,
+    "memory_usage_mb": 21.6,
+    "sensor_failure_violation": false
+  }
+]
